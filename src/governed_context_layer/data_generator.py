@@ -2,8 +2,8 @@ from faker import Faker
 import numpy as np
 import pandas as pd
 from datetime import datetime, timedelta
-from semantic_lakehouse.data_storage import read_parquet_datasets, write_parquet_datasets
-from semantic_lakehouse.data_validation import (
+from governed_context_layer.data_storage import read_parquet_datasets, write_parquet_datasets
+from governed_context_layer.data_validation import (
     validate_references,
     validate_business_rules,
     validate_refunds

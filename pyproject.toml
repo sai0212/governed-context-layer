@@ -1,7 +1,8 @@
+
 [project]
-name = "semantic-lakehouse-ai"
+name = "governed-context-layer"
 version = "0.1.0"
-description = "Exploring how semantic models improve LLM-powered analytics over an open lakehouse using Apache Iceberg and DuckDB."
+description = "Building a governed context layer for reliable AI-powered analytics using DuckDB and NVIDIA Auto Ontology."
 requires-python = ">=3.13,<3.14"
 dependencies = [
     "duckdb>=1.5.6",
@@ -16,4 +17,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/semantic_lakehouse"]
+only-include = ["src/governed_context_layer"]
+
+[tool.hatch.build.targets.wheel.sources]
+"src" = ""
