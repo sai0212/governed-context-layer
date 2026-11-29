@@ -1,0 +1,24 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated data
+data/raw/*
+data/warehouse/*
+
+# DuckDB files
+*.duckdb
+*.duckdb.wal
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
